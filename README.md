@@ -1,4 +1,11 @@
 # coderdoc
+
+> **This is an early version (2025), kept for reference.** CoderDoc has since become an ICU platform with prescriptions, progress notes, alerts and a web app. The current code is not in this repository. [Live demo with synthetic patients](https://esites.pro/coderdoc/app/#demo).
+>
+> **Esta é uma versão antiga (2025), mantida como referência.** O código atual do CoderDoc não está neste repositório. [Demonstração com pacientes fictícios](https://esites.pro/coderdoc/app/#demo).
+>
+> © Diego Lopes. All rights reserved. See [LICENSE](LICENSE).
+
 Blood Test Parser: Data extraction from PDF or Image (via OCR) to Excel/CSV Spreadsheet with Graph Generation for Analysis
 
 In order to get it working, set your exams files (pdf or images) inside the /exames/ folder. It can work for any language, just translate the terms inside the file compilar_exames.py file. Bellow these instructions is the reason why I made this code and attached with the files is the text that also inspired me: https://x.com/MikkaelSekeres/status/1695438539184279838/photo/1 - Thank you Mikkael Sekeres!
